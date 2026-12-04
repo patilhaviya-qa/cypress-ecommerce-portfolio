@@ -7,5 +7,10 @@
   "invalidUser": {
     "email": "wrong_user_999@testmail.com",
     "password": "WrongPassword123"
+  },
+  "NewUser": {
+    "name":"TestUser",
+    "email": "cypresstest@123"
   }
+
 }
