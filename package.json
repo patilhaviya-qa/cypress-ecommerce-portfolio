@@ -1,0 +1,15 @@
+{
+  "name": "cypress-ecommerce-portfolio",
+  "version": "1.0.0",
+  "description": "End-to-End UI and API Test Automation Framework using Cypress",
+  "scripts": {
+    "test": "npx cypress run",
+    "test:chrome": "npx cypress run --browser chrome",
+    "cy:open": "npx cypress open"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^16.3.0"
+  }
+}

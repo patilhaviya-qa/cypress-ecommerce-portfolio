@@ -1,0 +1,11 @@
+{
+  "validUser": {
+    "email": "cypresstest@mail.com",
+    "password": "test@123",
+    "name": "cypresstest"
+  },
+  "invalidUser": {
+    "email": "wrong_user_999@testmail.com",
+    "password": "WrongPassword123"
+  }
+}
